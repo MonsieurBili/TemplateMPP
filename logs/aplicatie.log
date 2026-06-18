@@ -1,0 +1,100 @@
+2026-06-18T18:15:53.977+03:00  INFO 17536 --- [main] org.example.Main                         : Starting Main using Java 21.0.9 with PID 17536 (D:\Faculta\MPP\Template2C\RestServices\build\classes\java\main started by Raul in D:\Faculta\MPP\Template2C)
+2026-06-18T18:15:53.979+03:00  INFO 17536 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-06-18T18:15:54.710+03:00  INFO 17536 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-18T18:15:54.726+03:00  INFO 17536 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-18T18:15:54.728+03:00  INFO 17536 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-18T18:15:54.766+03:00  INFO 17536 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-18T18:15:54.766+03:00  INFO 17536 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 753 ms
+2026-06-18T18:15:55.115+03:00  INFO 17536 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-18T18:15:55.121+03:00  INFO 17536 --- [main] org.example.Main                         : Started Main in 1.512 seconds (process running for 1.984)
+2026-06-18T18:16:05.309+03:00  INFO 17536 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18T18:16:05.309+03:00  INFO 17536 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-18T18:16:05.309+03:00  INFO 17536 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-06-18T18:16:08.335+03:00  INFO 17536 --- [http-nio-8080-exec-4] controller.UserController                : Entered login method
+2026-06-18T18:16:08.335+03:00  INFO 17536 --- [http-nio-8080-exec-4] service.ServicePlayer                    : Entering login in Service
+2026-06-18T18:16:08.467+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-06-18T18:16:08.478+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.cfg.Environment            : HHH000205: Loaded properties from resource hibernate.properties: {hibernate.connection.driver_class=org.sqlite.JDBC, hibernate.format_sql=true, hibernate.hbm2ddl.auto=update, hibernate.jdbc.use_get_generated_keys=false, hibernate.dialect=org.hibernate.community.dialect.SQLiteDialect, hibernate.highlight_sql=true, hibernate.connection.url=jdbc:sqlite:D:/Faculta/MPP/Template2C/src/joc1.db, hibernate.show_sql=true}
+2026-06-18T18:16:08.566+03:00  INFO 17536 --- [http-nio-8080-exec-4] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-18T18:16:08.762+03:00  WARN 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-18T18:16:08.774+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.pooling    : HHH10001005: Loaded JDBC driver class: org.sqlite.JDBC
+2026-06-18T18:16:08.774+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.pooling    : HHH10001012: Connecting with JDBC URL [jdbc:sqlite:D:/Faculta/MPP/Template2C/src/joc1.db]
+2026-06-18T18:16:08.774+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.pooling    : HHH10001001: Connection properties: {}
+2026-06-18T18:16:08.774+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.pooling    : HHH10001003: Autocommit mode: false
+2026-06-18T18:16:08.774+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.pooling    : HHH10001115: Connection pool size: 20 (min=1)
+2026-06-18T18:16:11.160+03:00  INFO 17536 --- [http-nio-8080-exec-4] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-18T18:16:11.192+03:00  INFO 17536 --- [http-nio-8080-exec-4] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@3615a68] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-06-18T18:16:11.812+03:00  INFO 17536 --- [http-nio-8080-exec-4] repository.RepositoryPlayer              : domain.Player@406afdf
+2026-06-18T18:16:11.828+03:00  INFO 17536 --- [http-nio-8080-exec-4] service.ServicePlayer                    : Player found in Service
+2026-06-18T18:16:11.828+03:00  INFO 17536 --- [http-nio-8080-exec-4] controller.UserController                : Player was successfully logged in -> Controller
+2026-06-18T18:18:33.103+03:00  INFO 17536 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-18T18:18:33.123+03:00  INFO 17536 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-18T18:18:35.837+03:00  INFO 31880 --- [main] org.example.Main                         : Starting Main using Java 21.0.9 with PID 31880 (D:\Faculta\MPP\Template2C\RestServices\build\classes\java\main started by Raul in D:\Faculta\MPP\Template2C)
+2026-06-18T18:18:35.839+03:00  INFO 31880 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-06-18T18:18:36.626+03:00  INFO 31880 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-18T18:18:36.640+03:00  INFO 31880 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-18T18:18:36.640+03:00  INFO 31880 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-18T18:18:36.688+03:00  INFO 31880 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-18T18:18:36.689+03:00  INFO 31880 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 813 ms
+2026-06-18T18:18:37.087+03:00  INFO 31880 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-18T18:18:37.091+03:00  INFO 31880 --- [main] org.example.Main                         : Started Main in 1.678 seconds (process running for 2.147)
+2026-06-18T18:18:41.134+03:00  INFO 31880 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18T18:18:41.147+03:00  INFO 31880 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-18T18:18:41.149+03:00  INFO 31880 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-18T18:18:44.190+03:00  INFO 31880 --- [http-nio-8080-exec-3] controller.UserController                : Entered login method
+2026-06-18T18:18:44.190+03:00  INFO 31880 --- [http-nio-8080-exec-3] service.ServicePlayer                    : Entering login in Service
+2026-06-18T18:18:44.313+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-06-18T18:18:44.319+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.cfg.Environment            : HHH000205: Loaded properties from resource hibernate.properties: {hibernate.connection.driver_class=org.sqlite.JDBC, hibernate.format_sql=true, hibernate.hbm2ddl.auto=update, hibernate.jdbc.use_get_generated_keys=false, hibernate.dialect=org.hibernate.community.dialect.SQLiteDialect, hibernate.highlight_sql=true, hibernate.connection.url=jdbc:sqlite:D:/Faculta/MPP/Template2C/src/joc1.db, hibernate.show_sql=true}
+2026-06-18T18:18:44.410+03:00  INFO 31880 --- [http-nio-8080-exec-3] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-18T18:18:44.609+03:00  WARN 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-18T18:18:44.616+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.pooling    : HHH10001005: Loaded JDBC driver class: org.sqlite.JDBC
+2026-06-18T18:18:44.616+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.pooling    : HHH10001012: Connecting with JDBC URL [jdbc:sqlite:D:/Faculta/MPP/Template2C/src/joc1.db]
+2026-06-18T18:18:44.616+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.pooling    : HHH10001001: Connection properties: {}
+2026-06-18T18:18:44.616+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.pooling    : HHH10001003: Autocommit mode: false
+2026-06-18T18:18:44.616+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.pooling    : HHH10001115: Connection pool size: 20 (min=1)
+2026-06-18T18:18:47.035+03:00  INFO 31880 --- [http-nio-8080-exec-3] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-18T18:18:47.066+03:00  INFO 31880 --- [http-nio-8080-exec-3] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@4654c20a] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-06-18T18:18:47.846+03:00  INFO 31880 --- [http-nio-8080-exec-3] repository.RepositoryPlayer              : Billy - jucator
+2026-06-18T18:18:47.846+03:00  INFO 31880 --- [http-nio-8080-exec-3] service.ServicePlayer                    : Player found in Service
+2026-06-18T18:18:47.846+03:00  INFO 31880 --- [http-nio-8080-exec-3] controller.UserController                : Player was successfully logged in -> Controller
+2026-06-18T18:23:21.589+03:00  INFO 31880 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-18T18:23:21.603+03:00  INFO 31880 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-18T18:28:44.292+03:00  INFO 5524 --- [main] org.example.Main                         : Starting Main using Java 21.0.9 with PID 5524 (D:\Faculta\MPP\Template2C\RestServices\build\classes\java\main started by Raul in D:\Faculta\MPP\Template2C)
+2026-06-18T18:28:44.292+03:00  INFO 5524 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-06-18T18:28:45.068+03:00  INFO 5524 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-18T18:28:45.087+03:00  INFO 5524 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-18T18:28:45.087+03:00  INFO 5524 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-06-18T18:28:45.133+03:00  INFO 5524 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-18T18:28:45.133+03:00  INFO 5524 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 812 ms
+2026-06-18T18:28:45.497+03:00  INFO 5524 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-18T18:28:45.503+03:00  INFO 5524 --- [main] org.example.Main                         : Started Main in 1.6 seconds (process running for 2.085)
+2026-06-18T18:28:49.975+03:00  INFO 5524 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18T18:28:49.975+03:00  INFO 5524 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-18T18:28:49.975+03:00  INFO 5524 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-06-18T18:28:50.134+03:00  INFO 5524 --- [http-nio-8080-exec-1] controller.UserController                : Entered login method
+2026-06-18T18:28:50.134+03:00  INFO 5524 --- [http-nio-8080-exec-1] service.ServicePlayer                    : Entering login in Service
+2026-06-18T18:28:50.469+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-06-18T18:28:50.488+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.cfg.Environment            : HHH000205: Loaded properties from resource hibernate.properties: {hibernate.connection.driver_class=org.sqlite.JDBC, hibernate.format_sql=true, hibernate.hbm2ddl.auto=update, hibernate.jdbc.use_get_generated_keys=false, hibernate.dialect=org.hibernate.community.dialect.SQLiteDialect, hibernate.highlight_sql=true, hibernate.connection.url=jdbc:sqlite:D:/Faculta/MPP/Template2C/src/joc1.db, hibernate.show_sql=true}
+2026-06-18T18:28:50.597+03:00  INFO 5524 --- [http-nio-8080-exec-1] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-18T18:28:50.835+03:00  WARN 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-18T18:28:50.835+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.pooling    : HHH10001005: Loaded JDBC driver class: org.sqlite.JDBC
+2026-06-18T18:28:50.835+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.pooling    : HHH10001012: Connecting with JDBC URL [jdbc:sqlite:D:/Faculta/MPP/Template2C/src/joc1.db]
+2026-06-18T18:28:50.835+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.pooling    : HHH10001001: Connection properties: {}
+2026-06-18T18:28:50.835+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.pooling    : HHH10001003: Autocommit mode: false
+2026-06-18T18:28:50.851+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.pooling    : HHH10001115: Connection pool size: 20 (min=1)
+2026-06-18T18:28:52.943+03:00  INFO 5524 --- [http-nio-8080-exec-1] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-18T18:28:52.962+03:00  INFO 5524 --- [http-nio-8080-exec-1] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@736b491] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-06-18T18:28:53.354+03:00  INFO 5524 --- [http-nio-8080-exec-1] repository.RepositoryPlayer              : Billy - jucator
+2026-06-18T18:28:53.355+03:00  INFO 5524 --- [http-nio-8080-exec-1] service.ServicePlayer                    : Player found in Service
+2026-06-18T18:28:53.355+03:00  INFO 5524 --- [http-nio-8080-exec-1] controller.UserController                : Player was successfully logged in -> Controller
+2026-06-18T18:30:30.185+03:00  INFO 5524 --- [http-nio-8080-exec-4] controller.UserController                : Entered login method
+2026-06-18T18:30:30.185+03:00  INFO 5524 --- [http-nio-8080-exec-4] service.ServicePlayer                    : Entering login in Service
+2026-06-18T18:30:30.188+03:00  INFO 5524 --- [http-nio-8080-exec-4] repository.RepositoryPlayer              : Billy - jucator
+2026-06-18T18:30:30.189+03:00  INFO 5524 --- [http-nio-8080-exec-4] service.ServicePlayer                    : Player found in Service
+2026-06-18T18:30:30.189+03:00  INFO 5524 --- [http-nio-8080-exec-4] controller.UserController                : Player was successfully logged in -> Controller
+2026-06-18T18:30:57.885+03:00  INFO 5524 --- [http-nio-8080-exec-8] controller.UserController                : Entered login method
+2026-06-18T18:30:57.886+03:00  INFO 5524 --- [http-nio-8080-exec-8] service.ServicePlayer                    : Entering login in Service
+2026-06-18T18:30:57.887+03:00  INFO 5524 --- [http-nio-8080-exec-8] repository.RepositoryPlayer              : Billy - jucator
+2026-06-18T18:30:57.888+03:00  INFO 5524 --- [http-nio-8080-exec-8] service.ServicePlayer                    : Player found in Service
+2026-06-18T18:30:57.888+03:00  INFO 5524 --- [http-nio-8080-exec-8] controller.UserController                : Player was successfully logged in -> Controller
+2026-06-18T18:32:06.789+03:00  INFO 5524 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-18T18:32:06.805+03:00  INFO 5524 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete

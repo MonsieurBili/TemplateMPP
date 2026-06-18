@@ -1,0 +1,4 @@
+rootProject.name = 'Template2C'
+include 'model'
+include 'persistence'
+include 'RestServices'
